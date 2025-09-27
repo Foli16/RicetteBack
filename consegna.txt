@@ -1,0 +1,22 @@
+Progetto per ricette
+1) Creare progetto spring e database (scegliere nome a piacere per entrambi), collegarli tramite application.properties
+2) Creare entità ricetta
+    - id
+    - nome
+    - tipo (primo,secondo,contorno,dolce) (carino con enum)
+    - ingredienti (lista di stringhe) (ricordatevi element colletion)
+    - kcal (int)
+    - tempoPreparazione (int, in minuti)
+3) Creare repository, dtos e controller che espone i classici metodi rest (get singola, get totale, post, put e delete)
+4)  Provare i metodi uno a uno, subito dopo averli scritti, inviando request da POSTMAN
+4a) Opzionale ma carino, inserite controllo degli errori con eccezioni e exceptionHandler
+5) Creare progetto angular (consiglio di clonare FrontEndSemicompleto, che è già configurato con proxy e bootstrap)
+6) Impostare 3 componenti: homepage, pagina con tutte le ricette, pagina per inserimento nuova ricetta
+        impostare le routes per navigazione (esempio nel FrontEndSemicompleto)
+6a) Avrete anche bisogno del model
+7) Impostare nella pagina con tutte le ricette filtri lato frontend per mostrare solo ricette:
+    -contente un ingrediente a scelta
+    -di un solo tipo
+    -con kcal sotto un tot
+    -con tempo di preparazione minore di tot
+7a) se rimane tempo giocare con bootstrapper rendere bello il sito
